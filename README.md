@@ -116,4 +116,4 @@ Skill bawaan Hermes lainnya (44 buah) **tidak** dipindahkan untuk menghindari
 bentrok; skill itu tetap dikelola `hermes update` di `~/.hermes/skills/` dan
 tetap bisa dibaca OpenCode lewat path kedua. Lihat `docs/roadmap.md`.
 
-Remote: `https://github.com/1achrizky/agentiku.git`.
+Remote: `git@github.com:1achrizky/agentiku.git` (SSH).

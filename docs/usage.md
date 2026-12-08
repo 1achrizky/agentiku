@@ -10,7 +10,7 @@ menjalankan pipeline dokumen, menambah capability, dan merawat repo.
 | Hal | Nilai |
 |---|---|
 | Repo | `~/agentic` |
-| Remote | `https://github.com/1achrizky/agentiku.git` |
+| Remote | `git@github.com:1achrizky/agentiku.git` (SSH) |
 | Skill Hermes | `skills.create_dir` → `~/agentic/skills` |
 | OpenCode skills | `~/agentic/skills` + `~/.hermes/skills` |
 | OpenCode instructions | `~/agentic/instructions/global.md` |
@@ -272,24 +272,30 @@ git push
 Scope yang dipakai: `skills`, `agents`, `instructions`, `adapters`, `scripts`,
 `docs`.
 
-### Autentikasi push (HTTPS)
+### Autentikasi push
 
-GitHub tidak menerima password akun untuk push. Pilih salah satu:
+Repo ini memakai **SSH** dan key `~/.ssh/id_ed25519` sudah terautentikasi
+sebagai `1achrizky`, jadi `git push` langsung bekerja.
 
-**Personal Access Token (HTTPS):**
+Jika ingin memakai HTTPS (token), ubah remote dan siapkan Personal Access
+Token:
 
 ```bash
+git remote set-url origin https://github.com/1achrizky/agentiku.git
 git config --global credential.helper store   # opsional
 git push
 # username: 1achrizky
 # password: <personal access token>
 ```
 
-**SSH:**
+Membuat token: GitHub → Settings → Developer settings → Personal access
+tokens → Fine-grained tokens → izinkan `Contents: Read and write` untuk repo
+`agentiku`.
+
+Kembali ke SSH:
 
 ```bash
 git remote set-url origin git@github.com:1achrizky/agentiku.git
-git push -u origin main
 ```
 
 Jika identitas git belum diatur:
