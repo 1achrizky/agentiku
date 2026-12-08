@@ -35,6 +35,11 @@ agentic/
 Aturan penting: **agent tidak boleh menduplikasi prosedur skill.** Agent memilih
 kapan dipakai, menyiapkan input, lalu memanggil skill untuk langkah detail.
 
+## Panduan
+
+Panduan pemakaian lengkap (pipeline, per-harness, git, troubleshooting):
+**[`docs/usage.md`](docs/usage.md)**.
+
 ## Quick start
 
 ```bash
@@ -97,12 +102,18 @@ Panduan lengkap: `docs/authoring-agents.md`.
 
 ## Status migrasi
 
-Saat ini repo memuat 3 skill milik Anda:
+Repo memuat:
 
-- `docs/project-docs`
-- `software-development/backend-from-spec`
-- `software-development/cli-tool-install`
+- **3 skill yang dimigrasi** dari `~/.hermes/skills`:
+  - `docs/project-docs`
+  - `software-development/backend-from-spec`
+  - `software-development/cli-tool-install`
+- **3 skill pipeline baru**: `docs/ticketing`, `docs/tech-docs`,
+  `docs/wi-builder`.
+- **4 agent**: `ticketing`, `project-docs`, `tech-docs`, `wi-builder`.
 
-Skill bawaan Hermes (44 buah) **tidak** dipindahkan untuk menghindari bentrok;
-skill itu tetap dikelola `hermes update` di `~/.hermes/skills/` dan tetap bisa
-dibaca OpenCode lewat path kedua. Lihat `docs/roadmap.md`.
+Skill bawaan Hermes lainnya (44 buah) **tidak** dipindahkan untuk menghindari
+bentrok; skill itu tetap dikelola `hermes update` di `~/.hermes/skills/` dan
+tetap bisa dibaca OpenCode lewat path kedua. Lihat `docs/roadmap.md`.
+
+Remote: `https://github.com/1achrizky/agentiku.git`.
