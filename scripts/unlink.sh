@@ -51,7 +51,14 @@ if [ "$DO_OPENCODE" -eq 1 ]; then
   fi
   if [ -L "$cfgdir/agents" ]; then
     rm "$cfgdir/agents"
-    echo "opencode: removed agents symlink"
+    echo "opencode: removed agents directory symlink"
+  elif [ -d "$cfgdir/agents" ]; then
+    for f in "$AGENTS"/*.md; do
+      [ "$(basename "$f")" = "README.md" ] && continue
+      target="$cfgdir/agents/$(basename "$f")"
+      [ -L "$target" ] && rm "$target"
+    done
+    echo "opencode: removed agent file symlinks"
   fi
 fi
 

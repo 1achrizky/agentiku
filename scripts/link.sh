@@ -90,17 +90,18 @@ do_opencode() {
   local cfgdir="${XDG_CONFIG_HOME:-$HOME/.config}/opencode"
   run mkdir -p "$cfgdir"
 
-  if [ -e "$cfgdir/agents" ] && [ ! -L "$cfgdir/agents" ]; then
-    echo "opencode: $cfgdir/agents exists; linking files individually"
-    run mkdir -p "$cfgdir/agents"
-    local f
-    for f in "$AGENTS"/*.md; do
-      [ "$(basename "$f")" = "README.md" ] && continue
-      run ln -sfn "$f" "$cfgdir/agents/$(basename "$f")"
-    done
-  else
-    run ln -sfn "$AGENTS" "$cfgdir/agents"
+  # Link agent files individually: a directory symlink would also expose
+  # README.md, which OpenCode would register as an agent named "README".
+  if [ -L "$cfgdir/agents" ]; then
+    run rm "$cfgdir/agents"
   fi
+  run mkdir -p "$cfgdir/agents"
+
+  local f
+  for f in "$AGENTS"/*.md; do
+    [ "$(basename "$f")" = "README.md" ] && continue
+    run ln -sfn "$f" "$cfgdir/agents/$(basename "$f")"
+  done
 
   if [ "$DRY" -eq 1 ]; then
     echo "DRY: python3 $REPO/scripts/opencode_config.py $REPO"
