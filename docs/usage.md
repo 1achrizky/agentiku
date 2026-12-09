@@ -50,8 +50,8 @@ dipakai, menyiapkan input, lalu memanggil skill.
 ## 2. Pipeline dokumen
 
 ```
-ticketing → project-docs → tech-docs → wi-builder
-   tiket        PRD/sprint     kontrak teknis   work item
+ticketing → project-docs → tech-docs → wi-builder → backend-implementor
+   tiket        PRD/sprint     kontrak teknis   work item    implementasi BE
 ```
 
 Contoh hasil akhir di sebuah proyek:
@@ -158,6 +158,7 @@ Skill bisa dipakai tanpa pipeline penuh.
 | Memecah sprint jadi task | `wi-builder` |
 | Membuat tiket | `ticketing` |
 | Implementasi backend dari dokumen | `backend-from-spec` |
+| Mengimplementasi WI backend satu sprint | agent `backend-implementor` (memakai `backend-from-spec`) |
 | Memasang CLI/service pihak ketiga | `cli-tool-install` |
 
 Contoh Hermes:

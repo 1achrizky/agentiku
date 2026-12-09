@@ -59,7 +59,7 @@ Nilai `mode`:
 ## Pipeline saat ini
 
 ```
-ticketing → project-docs → tech-docs → wi-builder
+ticketing → project-docs → tech-docs → wi-builder → backend-implementor
 ```
 
 Lihat `instructions/project-docs-workflow.md` untuk struktur direktori dan

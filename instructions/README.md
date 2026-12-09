@@ -5,6 +5,8 @@ ambient instruction oleh harness yang mendukung.
 
 - `global.md` — aturan perilaku umum (semua proyek).
 - `project-docs-workflow.md` — struktur direktori & template pipeline dokumen.
+- `rust-convention.instruction.md` — konvensi backend Rust (proyek Rust);
+  di-auto-detect agent `backend-implementor` saat memilih framework.
 
 Jangan taruh prosedur spesifik tugas di sini; itu milik `skills/`. File di sini
 hanya berisi aturan yang berlaku di banyak tugas.
