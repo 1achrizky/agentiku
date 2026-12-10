@@ -60,6 +60,7 @@ Nilai `mode`:
 
 ```
 ticketing → project-docs → tech-docs → wi-builder → backend-implementor
+                                                   └→ frontend-implementor
 ```
 
 Lihat `instructions/project-docs-workflow.md` untuk struktur direktori dan
