@@ -159,6 +159,7 @@ Skill bisa dipakai tanpa pipeline penuh.
 | Membuat tiket | `ticketing` |
 | Implementasi backend dari dokumen | `backend-from-spec` |
 | Mengimplementasi WI backend satu sprint | agent `backend-implementor` (memakai `backend-from-spec`) |
+| Mengimplementasi frontend dari dokumen spec | `frontend-from-spec` |
 | Memasang CLI/service pihak ketiga | `cli-tool-install` |
 
 Contoh Hermes:

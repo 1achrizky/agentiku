@@ -7,6 +7,9 @@ ambient instruction oleh harness yang mendukung.
 - `project-docs-workflow.md` — struktur direktori & template pipeline dokumen.
 - `rust-convention.instruction.md` — konvensi backend Rust (proyek Rust);
   di-auto-detect agent `backend-implementor` saat memilih framework.
+- `frontend-convention.instruction.md` — konvensi frontend web (SvelteKit,
+  shadcn-svelte, TanStack Query, Tailwind); di-auto-detect agent frontend
+  saat memilih framework.
 
 Jangan taruh prosedur spesifik tugas di sini; itu milik `skills/`. File di sini
 hanya berisi aturan yang berlaku di banyak tugas.
